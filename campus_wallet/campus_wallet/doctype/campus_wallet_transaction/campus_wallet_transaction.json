@@ -6,10 +6,12 @@
  "engine": "InnoDB",
  "field_order": [
   "wallet_section",
+  "campus_wallet",
   "transaction_type",
   "amount",
   "transaction_date",
-  "amended_from"
+  "amended_from",
+  "is_subsidized"
  ],
  "fields": [
   {
@@ -49,13 +51,26 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_subsidized",
+   "fieldtype": "Check",
+   "label": "Is subsidized"
+  },
+  {
+   "fieldname": "campus_wallet",
+   "fieldtype": "Link",
+   "label": "Campus Wallet",
+   "options": "Campus Wallet",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-06-29 20:13:26.867436",
+ "modified": "2026-06-29 23:58:50.668920",
  "modified_by": "Administrator",
  "module": "Campus Wallet",
  "name": "Campus Wallet Transaction",
